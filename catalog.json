@@ -35,6 +35,40 @@
         "Partidas online",
         "Bots y tutorial"
       ]
+    },
+    {
+      "id": "lucky100",
+      "name": "Lucky100",
+      "tagline": "Tira los dados y busca el 100.",
+      "description": "Un juego de dados en la taberna del universo Gol'wark. Lanza los dos dados de diez caras y persigue el 100.",
+      "genre": "DADOS · TABERNA",
+      "engine": "Unity",
+      "status": "available",
+      "websiteUrl": "",
+      "downloadPageUrl": "https://github.com/Radega1993/golwark-games-releases/releases",
+      "cover": "lucky100-banner.webp",
+      "logo": "lucky100-logo.webp",
+      "platforms": {
+        "windows-x64": {
+          "version": "1.0.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/lucky100-v1.0.0/Lucky100-v1.0.0-windows-x64.zip",
+          "sha256": "2b85dfc4af65a572a94c29f3ad0780d769e1243ec6169778065ebd28ab5d0409",
+          "executable": "Lucky100.exe",
+          "sizeBytes": 49899562
+        },
+        "linux-x64": {
+          "version": "1.0.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/lucky100-v1.0.0/Lucky100-v1.0.0-linux-x64.zip",
+          "sha256": "45e22fa0e46bdd932313286ea4c3cdd86c71e11b6884abf4fa4710efa08a39c4",
+          "executable": "Lucky100.x86_64",
+          "sizeBytes": 47757006
+        }
+      },
+      "features": [
+        "Dos dados de diez",
+        "Busca el 100",
+        "Taberna"
+      ]
     }
   ]
 }
