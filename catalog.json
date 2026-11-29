@@ -15,18 +15,18 @@
       "logo": "warpaz-logo.webp",
       "platforms": {
         "windows-x64": {
-          "version": "2.0.11",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.0.11/WarpazTCG-v2.0.11-windows-x64.zip",
-          "sha256": "99642f0e9bea3e1b616eeaf8f9cc514c523b3af625bc17973ff3019ce4493071",
+          "version": "2.1.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.1.0/WarpazTCG-v2.1.0-windows-x64.zip",
+          "sha256": "278aaf9e48f347958e96f5d69438e452f21dafcf151ceb698ecc42562fd706ce",
           "executable": "WarpazTCG.exe",
-          "sizeBytes": 281800911
+          "sizeBytes": 406409873
         },
         "linux-x64": {
-          "version": "2.0.11",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.0.11/WarpazTCG-v2.0.11-linux-x64.zip",
-          "sha256": "94f8ee9e0dc5669fc6fe035330452b06bb1eb5e29d7210616bc1c36914e9700c",
+          "version": "2.1.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.1.0/WarpazTCG-v2.1.0-linux-x64.zip",
+          "sha256": "31974051a6ce78d735e5ef4dd0d3038f817fc7a431fedd7b168cdb1ef1ffb86d",
           "executable": "WarpazTCG.x86_64",
-          "sizeBytes": 280025786
+          "sizeBytes": 405187743
         }
       },
       "features": [
@@ -50,18 +50,18 @@
       "logo": "lucky100-logo.webp",
       "platforms": {
         "windows-x64": {
-          "version": "1.0.1",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/lucky100-v1.0.1/Lucky100-v1.0.1-windows-x64.zip",
-          "sha256": "85e5323a0811bbcd996f326a3f91a88bb7f8c794925d97a79acd710c5583388f",
+          "version": "1.0.2",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/lucky100-v1.0.2/Lucky100-v1.0.2-windows-x64.zip",
+          "sha256": "86d39b02a0ea71cb61fd9441de3faa2ddbddc025ae773c0fc4ab76eb839cd724",
           "executable": "Lucky100.exe",
-          "sizeBytes": 48992044
+          "sizeBytes": 47204306
         },
         "linux-x64": {
-          "version": "1.0.1",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/lucky100-v1.0.1/Lucky100-v1.0.1-linux-x64.zip",
-          "sha256": "1c1e0a69becf43e7362a0afdd1a5b555f351132288d849122f9c80b76b3c3531",
+          "version": "1.0.2",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/lucky100-v1.0.2/Lucky100-v1.0.2-linux-x64.zip",
+          "sha256": "d6b42b34167cf8aa150f21ff999fdef0ff4582a2332e8028b3add619abb9a36d",
           "executable": "Lucky100.x86_64",
-          "sizeBytes": 46859321
+          "sizeBytes": 45071370
         }
       },
       "features": [
