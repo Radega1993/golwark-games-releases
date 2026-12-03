@@ -15,18 +15,18 @@
       "logo": "warpaz-logo.webp",
       "platforms": {
         "windows-x64": {
-          "version": "2.2.0",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.2.0/WarpazTCG-v2.2.0-windows-x64.zip",
-          "sha256": "c3e42100249d9d80194d6fb053aee7f1dfedddcca1b5e59e552d830d60bba86a",
+          "version": "2.3.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.3.0/WarpazTCG-v2.3.0-windows-x64.zip",
+          "sha256": "8f797bb93cd7d2f38e5f9ff884102a5149902110760e5e4316e042b8ca5049d9",
           "executable": "WarpazTCG.exe",
-          "sizeBytes": 418450532
+          "sizeBytes": 417052775
         },
         "linux-x64": {
-          "version": "2.2.0",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.2.0/WarpazTCG-v2.2.0-linux-x64.zip",
-          "sha256": "a31981ce5eb6d8d430aba4eb21bfd2aa6d4cab2a350ce5b5b881da12d4df2153",
+          "version": "2.3.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/warpaztcg-v2.3.0/WarpazTCG-v2.3.0-linux-x64.zip",
+          "sha256": "af6b85108debca6ffbe39c6ac4ae820dd8b455704d1b17dd1ac73763fb65a602",
           "executable": "WarpazTCG.x86_64",
-          "sizeBytes": 416687870
+          "sizeBytes": 415346828
         }
       },
       "features": [
