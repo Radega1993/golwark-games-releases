@@ -69,6 +69,40 @@
         "Busca el 100",
         "Taberna"
       ]
+    },
+    {
+      "id": "tharvok",
+      "name": "THARVOK",
+      "tagline": "Tharvok es el bastión. Tú decides quién lo defiende.",
+      "description": "Las sendas de Gol'wark se han abierto. Recluta un aventurero en la taberna, ponlo junto al camino y deja avanzar la oleada: él ataca solo. Si la puerta llega a cero, la senda cae.",
+      "genre": "BASTIÓN · OLEADAS",
+      "engine": "Unity",
+      "status": "available",
+      "websiteUrl": "",
+      "downloadPageUrl": "https://github.com/Radega1993/golwark-games-releases/releases",
+      "cover": "tharvok-banner.webp",
+      "logo": "tharvok-logo.webp",
+      "platforms": {
+        "windows-x64": {
+          "version": "1.0.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/tharvok-v1.0.0/THARVOK-v1.0.0-windows-x64.zip",
+          "sha256": "c0c23fb440b15da42b95e4637891b32dba5642a353b406e8b3fa81d826e68984",
+          "executable": "THARVOK.exe",
+          "sizeBytes": 186990660
+        },
+        "linux-x64": {
+          "version": "1.0.0",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/tharvok-v1.0.0/THARVOK-v1.0.0-linux-x64.zip",
+          "sha256": "f100404d39248c25a29e9c561d84d8e67fcd343d66b2f387300ec230cb4462fe",
+          "executable": "THARVOK.x86_64",
+          "sizeBytes": 184921117
+        }
+      },
+      "features": [
+        "Taberna",
+        "Oleadas",
+        "Compañía"
+      ]
     }
   ]
 }
