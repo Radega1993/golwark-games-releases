@@ -84,18 +84,18 @@
       "logo": "tharvok-logo.webp",
       "platforms": {
         "windows-x64": {
-          "version": "1.0.3",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/tharvok-v1.0.3/THARVOK-v1.0.3-windows-x64.zip",
-          "sha256": "eca65f0719f9759b4ed1db16f13fc4879342719edcb67dc9db7a893c087acaf5",
+          "version": "1.0.4",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/tharvok-v1.0.4/THARVOK-v1.0.4-windows-x64.zip",
+          "sha256": "048ccdbf8bebfa147182a8c855d4db5324812942a8146889920faf4dbe815c28",
           "executable": "THARVOK.exe",
-          "sizeBytes": 183319586
+          "sizeBytes": 183323925
         },
         "linux-x64": {
-          "version": "1.0.3",
-          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/tharvok-v1.0.3/THARVOK-v1.0.3-linux-x64.zip",
-          "sha256": "e76afb47d35c6a45b4800a04afcd54e5b29b5b9d077042f424b5d01de07bb196",
+          "version": "1.0.4",
+          "url": "https://github.com/Radega1993/golwark-games-releases/releases/download/tharvok-v1.0.4/THARVOK-v1.0.4-linux-x64.zip",
+          "sha256": "2c29fd9791be727c387367efa46e604af05154cc212357b36df532d5fd0107dc",
           "executable": "THARVOK.x86_64",
-          "sizeBytes": 181272928
+          "sizeBytes": 181277241
         }
       },
       "features": [
